@@ -86,7 +86,7 @@ cd python3-mundo02_estruturas-de-controle
 
 ### 2. Executar um exercício
 ```bash
-python desafio036.py
+python Ex036.py
 ```
 
 ---
